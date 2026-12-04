@@ -24,7 +24,7 @@ TRUTH TABLE OF 4:1 MULTIPLEXER
 - 1 |  0 |  X |  X |  0 |  X | 0
 - 1 |  0 |  X |  X |  1 |  X | 1
 - 1 |  1 |  X |  X |  X |  0 | 0
- -1 |  1 |  X |  X |  X |  1 | 1
+- 1 |  1 |  X |  X |  X |  1 | 1
 
 - X = Don't Care
 
