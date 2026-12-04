@@ -13,12 +13,29 @@ A 4:1 MUX has:
 The select lines determine which input is connected to the output.
 
 # Truth Table
-S1| S0| Output (Y)
-0| 0| I0
-0| 1| I1
-1| 0| I2
-1| 1| I3
+TRUTH TABLE OF 4:1 MULTIPLEXER
 
+S1 | S0 | I0 | I1 | I2 | I3 | Y
+--------------------------------
+ 0 |  0 |  0 |  X |  X |  X | 0
+ 0 |  0 |  1 |  X |  X |  X | 1
+ 0 |  1 |  X |  0 |  X |  X | 0
+ 0 |  1 |  X |  1 |  X |  X | 1
+ 1 |  0 |  X |  X |  0 |  X | 0
+ 1 |  0 |  X |  X |  1 |  X | 1
+ 1 |  1 |  X |  X |  X |  0 | 0
+ 1 |  1 |  X |  X |  X |  1 | 1
+
+X = Don't Care
+
+SELECTION TABLE
+
+S1 | S0 | Selected Input | Output
+----------------------------------
+ 0 |  0 |      I0        | Y = I0
+ 0 |  1 |      I1        | Y = I1
+ 1 |  0 |      I2        | Y = I2
+ 1 |  1 |      I3        | Y = I3
 # Boolean Expression
 assign y = (~s1 & ~s0 & i0) |
            (~s1 &  s0 & i1) |
